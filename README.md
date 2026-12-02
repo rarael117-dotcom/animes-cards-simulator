@@ -10,6 +10,7 @@ Derrote inimigos, colete moedas, abra pacotes de cartas de anime, monte seu time
 | [`docs/README.md`](docs/README.md) | Documento de design consolidado (fonte da verdade) |
 | [`docs/PENDENCIAS.md`](docs/PENDENCIAS.md) | Tudo que falta decidir (❓) e as contradições (⚠️) |
 | [`CHANGELOG.md`](CHANGELOG.md) | Histórico das decisões de design |
+| `src/shared/Config/` | Dados do jogo em Luau: elementos, raridades, 72 personagens, mapas, chances da roleta, Forja |
 | `tools/` | Scripts de apoio (ex.: criar as issues no GitHub) |
 
 ## Legenda usada nos documentos

@@ -2,6 +2,13 @@
 
 Formato: data — decisão (seção do `docs/README.md`).
 
+## 02/12/2026 — Configs como dados
+
+- Criados os 6 arquivos de config em `src/shared/Config/`, conferidos contra o `docs/README.md`.
+- Tabela de elementos: "fraco contra" é sempre o inverso de "forte contra"; só o "forte contra" é guardado.
+- Na roleta, dentro da mesma raridade, todos os personagens têm a mesma chance (🟡, a confirmar).
+- Encontrada conta que não fecha na Forja: 7 torres médias não pagam 1.640 fragmentos (issue #23).
+
 ## 02/12/2026 — Consolidação
 
 - Os 20 documentos do projeto foram unidos em `docs/README.md`.
