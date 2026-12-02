@@ -11,7 +11,8 @@ Derrote inimigos, colete moedas, abra pacotes de cartas de anime, monte seu time
 | [`docs/PENDENCIAS.md`](docs/PENDENCIAS.md) | Tudo que falta decidir (❓) e as contradições (⚠️) |
 | [`CHANGELOG.md`](CHANGELOG.md) | Histórico das decisões de design |
 | `src/shared/Config/` | Dados do jogo em Luau: elementos, raridades, 72 personagens, mapas, chances da roleta, Forja |
-| `tools/` | Scripts de apoio (ex.: criar as issues no GitHub) |
+| [`docs/ECONOMIA.md`](docs/ECONOMIA.md) | Relatório de economia gerado pelo simulador |
+| `tools/` | `criar_issues.py` (issues a partir das pendências) e `simulador_economia.py` (gera o relatório de economia) |
 
 ## Legenda usada nos documentos
 
