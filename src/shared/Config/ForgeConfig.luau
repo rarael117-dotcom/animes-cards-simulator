@@ -33,7 +33,7 @@ ForgeConfig.CAP_INCLUDES_GRADE = nil :: boolean? -- TODO(#15 · P6)
 -- Fragmentos ganhos (mapa 1).
 ForgeConfig.FRAGMENTS_PER_TOWER = {
 	Easy = 0, -- torre fácil não dá fragmento
-	Medium = 225, -- TODO(#23 · P14): 7 torres médias não chegam a 1.640
+	Medium = 225, -- 8 torres médias pagam a subida até secreta (#23)
 	Hard = 280,
 	Ultra = 340,
 }

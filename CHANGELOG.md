@@ -2,6 +2,11 @@
 
 Formato: data — decisão (seção do `docs/README.md`).
 
+## 02/12/2026 — Ajustes após conferência
+
+- Forja: o texto passa a dizer "8 torres médias, 6 difíceis ou 5 ultra"; a torre média continua dando 225 fragmentos. (§8, issue #23)
+- Exibição das chances: continua arredondando acima de 1% (épica 4,5% aparece "5%"), mas só na tela; o sorteio usa o valor exato. (§9)
+
 ## 02/12/2026 — Configs como dados
 
 - Criados os 6 arquivos de config em `src/shared/Config/`, conferidos contra o `docs/README.md`.

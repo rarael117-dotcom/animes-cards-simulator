@@ -36,6 +36,7 @@ RollConfig.LUCK_AFFECTS = { "Epic", "Legendary", "Mythic", "Secret" } :: { Rarit
 -- TODO(#2 · C2): sorte soma ou multiplica? A fórmula da sorte total ainda não existe.
 
 -- Exibição: acima de 1% arredonda para inteiro; abaixo, 2 algarismos significativos.
+-- O arredondamento é SÓ visual: o sorteio usa sempre o valor exato (ex.: épica 4,5% aparece "5%").
 RollConfig.DISPLAY_INTEGER_ABOVE = 1
 
 -- "1 em N" de uma raridade rara numa ilha.

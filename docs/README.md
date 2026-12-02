@@ -149,7 +149,7 @@ Avisos na tela 🟡: "Super efetivo!" (verde), "Pouco efetivo…" (cinza), "Resi
 Gasta só Fragmentos de Poder (não usa moeda). Custos × multiplicador do mapa mais alto liberado (×1,25 por ilha: 1,00 / 1,25 / 1,56 / 1,95 / 2,44 / 3,05).
 
 - Fragmentos por torre completa (mapa 1): média 225, difícil 280, ultra 340. Mini boss 25, boss 100, minion 1 (1%). Torre fácil não dá fragmento.
-- Subir raridade (mapa 1): 10 → 20 → 60 → 150 → 400 → 1.000 (total 1.640). Cada subida +10% dano e vida. = 7 torres médias, 6 difíceis ou 5 ultra (igual em todas as ilhas).
+- Subir raridade (mapa 1): 10 → 20 → 60 → 150 → 400 → 1.000 (total 1.640). Cada subida +10% dano e vida. = 8 torres médias, 6 difíceis ou 5 ultra (igual em todas as ilhas).
 - Subir nota: C→B 30, B→A 90, A→S 270, S→S+ 800.
 - Ponto de status: 5, 8, 11, 17, 25… (×1,5).
 - Teto: comum subido chega no máximo a 80% do mítico do mesmo mapa. ❓ nota entra no teto?

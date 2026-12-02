@@ -124,11 +124,3 @@ Etiquetas: decisão, cartas
 
 ### P13 · Telas: Progresso no menu ou em Configurações; minimapa ou barra; layout de celular/console
 Etiquetas: decisão, interface
-
-### P14 · Torre média: 7 torres não pagam a subida até secreta
-Etiquetas: decisão, forja, balanceamento
-
-O documento diz que subir uma carta de comum até secreta (1.640 fragmentos) custa "7 torres médias, 6 difíceis ou 5 ultra".
-As contas: 7 × 225 = 1.575 (faltam 65), 6 × 280 = 1.680 ✓, 5 × 340 = 1.700 ✓.
-
-**Decidir:** torre média passa a dar 235 fragmentos (7 × 235 = 1.645), ou o texto muda para "8 torres médias".
