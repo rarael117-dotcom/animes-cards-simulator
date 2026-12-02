@@ -2,6 +2,13 @@
 
 Formato: data — decisão (seção do `docs/README.md`).
 
+## 02/12/2026 — Estrutura do Rojo
+
+- Projeto pronto para o Rojo: `default.project.json`, `rokit.toml` (Rojo 7.4.4, selene, StyLua, Lune).
+- Script do servidor confere as configs ao dar Play e mostra o resultado no Output.
+- StreamingEnabled ligado (plano, etapa 2).
+- Guia de instalação em `docs/STUDIO.md`.
+
 ## 02/12/2026 — Ajustes após conferência
 
 - Forja: o texto passa a dizer "8 torres médias, 6 difíceis ou 5 ultra"; a torre média continua dando 225 fragmentos. (§8, issue #23)

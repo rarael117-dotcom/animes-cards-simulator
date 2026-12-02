@@ -1,0 +1,13 @@
+# Arquivos gerados pelo Rojo / Studio
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+sourcemap.json
+Packages/
+ServerPackages/
+
+# Sistema
+.DS_Store
+Thumbs.db
+__pycache__/
