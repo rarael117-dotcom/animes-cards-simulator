@@ -4,6 +4,7 @@
 Uso (na raiz do repositório, com o `gh` logado):
     python3 tools/criar_issues.py            # mostra o que seria criado
     python3 tools/criar_issues.py --criar    # cria de verdade
+    python3 tools/criar_issues.py --criar --repo dono/repo
 
 Issues com o mesmo título já existentes são puladas.
 """
@@ -54,20 +55,20 @@ def main():
         print(f"\n{len(itens)} issues. Rode com --criar para criar no GitHub.")
         return
 
-    existentes = {i["title"] for i in json.loads(gh("issue", "list", "--state", "all", "--limit", "500", "--json", "title"))}
-    etiquetas = sorted({e for i in itens for e in i["etiquetas"]})
-    for e in etiquetas:
-        subprocess.run(["gh", "label", "create", e, "--force", "--color", CORES.get(e, "c5def5")],
+    repo = gh("repo", "view", "--json", "nameWithOwner", "-q", ".nameWithOwner").strip() if "--repo" not in sys.argv \
+        else sys.argv[sys.argv.index("--repo") + 1]
+    existentes = {i["title"] for i in json.loads(gh("api", "--paginate", f"repos/{repo}/issues?state=all&per_page=100"))}
+    for e in sorted({e for i in itens for e in i["etiquetas"]}):
+        subprocess.run(["gh", "api", f"repos/{repo}/labels", "-f", f"name={e}", "-f", f"color={CORES.get(e, 'c5def5')}"],
                        capture_output=True)
     for i in itens:
         if i["titulo"] in existentes:
             print(f"já existe: {i['titulo']}")
             continue
-        args = ["issue", "create", "--title", i["titulo"], "--body", i["corpo"]]
-        for e in i["etiquetas"]:
-            args += ["--label", e]
-        print(gh(*args).strip())
-
+        payload = json.dumps({"title": i["titulo"], "body": i["corpo"], "labels": i["etiquetas"]})
+        r = subprocess.run(["gh", "api", f"repos/{repo}/issues", "--input", "-", "-q", ".html_url"],
+                           input=payload, check=True, capture_output=True, text=True)
+        print(r.stdout.strip())
 
 if __name__ == "__main__":
     main()
